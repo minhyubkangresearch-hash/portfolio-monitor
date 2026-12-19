@@ -1,0 +1,34 @@
+{
+  "updated_at": "2026-12-19T16:46:41Z",
+  "updated_kst": "2026-12-20 01:46 KST",
+  "market": {
+    "wti": {
+      "name": "WTI 원유",
+      "price": 81.25,
+      "to_warning": -6.25,
+      "to_critical": -1.25
+    },
+    "usdkrw": {
+      "name": "원/달러",
+      "rate": 1347.0,
+      "to_warning": 133.0,
+      "to_critical": 153.0
+    }
+  },
+  "alerts": [
+    {
+      "level": "critical",
+      "target": "WTI",
+      "msg": "[긴급] WTI $81.25 — $80 돌파"
+    }
+  ],
+  "rules": {
+    "samsung_warning": 183000,
+    "samsung_critical": 170000,
+    "hana_critical": 107000,
+    "wti_warning": 75,
+    "wti_critical": 80,
+    "krw_warning": 1480,
+    "krw_critical": 1500
+  }
+}
